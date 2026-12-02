@@ -213,6 +213,7 @@ export default function LoginPage() {
                     autoComplete="username"
                     required
                     className="login-input-element"
+                    suppressHydrationWarning
                   />
                 </div>
               </div>
@@ -235,12 +236,14 @@ export default function LoginPage() {
                     autoComplete="current-password"
                     required
                     className="login-input-element"
+                    suppressHydrationWarning
                   />
                 </div>
                 <button
                   type="button"
                   onClick={() => setShowPassword(!showPassword)}
                   className="login-password-toggle"
+                  suppressHydrationWarning
                   title={showPassword ? 'Sembunyikan password' : 'Lihat password'}
                 >
                   {showPassword ? <EyeOff size={17} /> : <Eye size={17} />}
@@ -283,6 +286,7 @@ export default function LoginPage() {
                 type="submit"
                 disabled={isLoading}
                 className="login-submit-btn"
+                suppressHydrationWarning
               >
                 {isLoading ? (
                   <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
